@@ -1,4 +1,4 @@
-# Bộ nhân mul16 – <Nguyễn Bá Thanh>, <77482403207>
+# Lab 3 Nguyen Ba Thanh 77482403207 (sua tren GitHub)
 
 Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
