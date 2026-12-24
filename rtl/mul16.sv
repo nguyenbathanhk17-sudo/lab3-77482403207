@@ -60,8 +60,8 @@ localparam int CW   = (W > 1) ? $clog2(W) : 1; // so bit cua cnt
             cnt    <= cnt + 1'b1;
         end
     end
-    // ===== TAM THOI: gan hang so de bien dich duoc. Xoa o lab bo nhan. =====
-    assign req_ready  = 1'b0;
-    assign resp_valid = 1'b0;
-    assign p       = '0;
+    // Ngo ra
+    assign req_ready  = (state == IDLE);
+    assign resp_valid = (state == DONE);
+    assign p          = acc;
 endmodule
